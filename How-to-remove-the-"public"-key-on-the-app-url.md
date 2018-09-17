@@ -6,8 +6,7 @@ Do do this you simpler follow these three steps and you are done
 
 2. change it content with this code snippet
 
-`
-<IfModule mod_rewrite.c>
+`<IfModule mod_rewrite.c>
     <IfModule mod_negotiation.c>
         Options -MultiViews -Indexes
     </IfModule>
@@ -39,8 +38,7 @@ Do do this you simpler follow these three steps and you are done
     #update this folders according to your need e.g css|js|images|fonts|...
     RewriteRule ^(app|css|generate|img|js|pages|posts|uploads|users|vendor)/(.*)$ public/$1/$2 [L,NC]
 
-</IfModule>
-`
+</IfModule>`
 
 3 renane you `server.php` file `index.php` and that is all
 
