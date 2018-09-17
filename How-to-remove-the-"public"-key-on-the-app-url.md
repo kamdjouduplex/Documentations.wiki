@@ -1,4 +1,4 @@
-# # # How to remove the "public" key on the app url
+# How to remove the "public" key on the app url
 
 Do do this you simpler follow these three steps and you are done
 
